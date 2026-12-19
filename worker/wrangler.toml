@@ -1,0 +1,22 @@
+name = "freellmapi"
+main = "build/worker/shim.mjs"
+compatibility_date = "2026-08-04"
+workers_dev = true
+
+[build]
+command = "cargo install -q worker-build && worker-build --release"
+
+[build.upload]
+format = "modules"
+main = "build/worker/shim.mjs"
+dir = "./build"
+
+[observability]
+enabled = true
+
+# Configure secrets with: wrangler secret put API_KEY
+# and provider keys, e.g. wrangler secret put PROVIDER_OPENROUTER_KEY
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://freellmapi.workers.dev"
+MAX_RETRIES = "6"
+CACHE_TTL_SECONDS = "0"
