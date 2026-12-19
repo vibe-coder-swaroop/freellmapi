@@ -1,22 +1,8 @@
-# Dependencies
-node_modules/
-
-# Next.js
-.next/
-out/
-
-# Env files
+/target
+/worker/target
+/worker/build
+.wrangler
+.DS_Store
 .env
 .env.local
-.env.production
-!.env.example
-
-# Vercel
-.vercel
-
-# Debug
-npm-debug.log*
-
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts
+*.log
